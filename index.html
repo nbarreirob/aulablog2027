@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12658a">
+  <meta name="description" content="Guía práctica del XXII Encuentro aulaBLOG 2027 en Infiesto, Asturias.">
+  <title>XXII Encuentro aulaBLOG 2027 · Infiesto</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="preconnect" href="https://tile.openstreetmap.org">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="XXII Encuentro aulaBLOG 2027, inicio">
+      <img src="assets/aulablog-logo.webp" alt="Logotipo de aulaBLOG">
+      <span><b>XXII Encuentro</b><small>Infiesto · 2027</small></span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="#mapa">Mapa</a>
+      <a href="#informacion">Información práctica</a>
+      <a href="#programa">Programa</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> 2 · 3 · 4 JULIO 2027&nbsp; — &nbsp;INFIESTO, ASTURIAS</p>
+        <h1>Nos vemos<br><em>en Infiesto.</em></h1>
+        <p class="intro">Todo lo que necesitas para disfrutar del XXII Encuentro aulaBLOG, en un solo lugar.</p>
+        <a class="primary-link" href="#mapa">Explorar el mapa <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="bubble bubble-blue">a</div>
+        <div class="bubble bubble-orange">B</div>
+        <div class="hero-caption">compartir · aprender · encontrarnos</div>
+      </div>
+    </section>
+
+    <section class="map-section" id="mapa">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow blue">ORIENTARSE EN INFIESTO</p>
+          <h2>El encuentro, <em>a un mapa de distancia.</em></h2>
+          <p>Localiza la sede y consulta los puntos útiles para organizar tu estancia.</p>
+        </div>
+        <div class="map-legend"><span class="legend-dot"></span> Sede del encuentro</div>
+      </div>
+      <div class="map-layout">
+        <aside class="map-sidebar">
+          <div class="searchbox"><span>⌕</span><input id="placeSearch" type="search" placeholder="Buscar un lugar…" aria-label="Buscar un lugar"></div>
+          <p class="side-label">PUNTOS DEL ENCUENTRO</p>
+          <button class="place-card active" data-target="venue">
+            <span class="place-icon venue-icon">⌖</span>
+            <span><b>La Benéfica</b><small>Sede del encuentro · Infiesto</small></span>
+            <span class="chevron">›</span>
+          </button>
+          <div class="coming-soon">
+            <b>Próximamente</b>
+            <p>Añadiremos restaurantes, alojamientos, aparcamientos y otros servicios recomendados para las personas asistentes.</p>
+          </div>
+          <a class="directions" href="https://www.google.com/maps/search/?api=1&query=La+Ben%C3%A9fica+de+Pilo%C3%B1a+Infiesto" target="_blank" rel="noopener">Cómo llegar <span>↗</span></a>
+        </aside>
+        <div class="map-wrap">
+          <div id="map" role="application" aria-label="Mapa interactivo de Infiesto"></div>
+          <div class="map-note">Mapa © OpenStreetMap</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-info" id="informacion">
+      <div class="section-heading compact">
+        <div><p class="eyebrow orange">PREPARA TU ENCUENTRO</p><h2>Información práctica</h2></div>
+        <p class="muted">Estamos preparando los detalles para que tengas todo a mano.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card"><span class="card-symbol orange-bg">⌂</span><h3>Alojamiento</h3><p>Opciones para alojarte cerca de la sede.</p><span class="status">Información pendiente</span></article>
+        <article class="info-card"><span class="card-symbol blue-bg">☕</span><h3>Dónde comer</h3><p>Restaurantes, cafeterías y lugares para compartir.</p><span class="status">Información pendiente</span></article>
+        <article class="info-card"><span class="card-symbol orange-bg">P</span><h3>Cómo llegar</h3><p>Indicaciones, aparcamiento y transporte.</p><span class="status">Información pendiente</span></article>
+        <article class="info-card"><span class="card-symbol blue-bg">✳</span><h3>Información útil</h3><p>Datos y recomendaciones para los días del encuentro.</p><span class="status">Información pendiente</span></article>
+      </div>
+    </section>
+
+    <section class="program-section" id="programa">
+      <div>
+        <p class="eyebrow blue">RESERVA LAS FECHAS</p>
+        <h2>Tres días para<br><em>compartir y aprender.</em></h2>
+      </div>
+      <div class="program-placeholder"><span class="calendar-mark">▦</span><div><b>Programa del XXII Encuentro aulaBLOG</b><p>Publicaremos aquí las actividades, horarios y espacios cuando estén confirmados.</p></div><span class="status">Próximamente</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/aulablog-logo.webp" alt="aulaBLOG">
+    <p>XXII Encuentro aulaBLOG 2027 · Infiesto, Asturias · 2, 3 y 4 de julio</p>
+    <a href="https://labenefica.org/es/" target="_blank" rel="noopener">La Benéfica de Piloña ↗</a>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>
